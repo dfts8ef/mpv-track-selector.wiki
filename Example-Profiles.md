@@ -16,6 +16,14 @@ The more options included, the more precise the matching
     },
 Need at least one `audio_` option and none of `subtitle_` or `secondary_subtitle_` options. Same applies for `Subtitle Only` and `Secondary Subtitle Only`, changing the option respectively
 
+### Subtitles & Secondary Subtitles
+    {
+        "description": "Subtitles & Secondary Subtitles",
+        "audio_lang": ["eng"],
+        "subtitle_lang": ["de"],
+        "secondary_subtitle_lang": ["fr"]
+    },
+
 ### Anime Sub over Dub
     {
         "description": "Anime Subtitled",
@@ -81,6 +89,13 @@ Within `track-selctor.conf` you choose whether to check the track title for `for
         "audio_lang": ["eng"],
         "audio_visual-impaired": "yes",
     },
+
+### Language Code not in track-selector-languages.json
+    {
+        "description": "Language Code not in map",
+        "audio_lang": ["fil", "fil-PH"]
+    },
+If your language is not in `track-selector-languages.json`, you can put the code and its variations for matching
 
 ### Only subtitles you can style in mpv.conf?
     {
