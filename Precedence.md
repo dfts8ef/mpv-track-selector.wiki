@@ -1,6 +1,9 @@
-If there are multiple tracks matching, precedence decides which is selected. 
+If there are multiple tracks matching, precedence decides which is selected.
 
 Precedence can be configured within `track-selector.conf`
+
+Subtitle precedence is used for secondary subtitles as well.
+
 | Precedence | Audio | Subtitle | How Chosen |
 |---|---|---|---|
 | codec | Yes | Yes | Ordered list (earliest preferred) |
@@ -33,11 +36,36 @@ This would still return multiple matches since both are titled `English`. If the
     subtitle_codec_order=ass,subrip,mov_text,webvtt,hdmv_pgs_subtitle,dvd_subtitle
 This filters tracks down to `sid=1`
 
-### Default Ordered Lists
-    audio_precedence=codec,channels,title,default,bitrate,id
-    subtitle_precedence=codec,title,default,id
-    audio_codec_order=pcm,dts-hd,truehd,flac,dts,opus,eac3,ac3,aac,vorbis,mp3,mp2
-    subtitle_codec_order=ass,subrip,mov_text,webvtt,hdmv_pgs_subtitle,dvd_subtitle
+## Examples
+
+### Prefer Surround Sound Audio
+    audio_precedence=channels
     audio_channels_order=8,7,6,5,4,3,2,1
+
+### Prefer Stereo Audio
+    audio_precedence=channels
+    audio_channels_order=2,8,7,6,5,4,3,1
+
+### Prefer Lossless Audio
+    audio_precedence=codec
+    audio_codec_order=pcm,dts-hd,truehd,flac,dts,opus,eac3,ac3,aac,vorbis,mp3,mp2
+
+### Prefer Original Audio over Dub
+    audio_precedence=title
     audio_title_order=original,dub
+
+### Prefer Substation Alpha (ASS/SSA) Subtitles
+    subtitle_precedence=codec
+    subtitle_codec_order=ass,subrip,mov_text,webvtt,hdmv_pgs_subtitle,dvd_subtitle
+
+### Prefer Retail Subtitles
+    subtitle_precedence=codec
+    subtitle_codec_order=hdmv_pgs_subtitle,dvd_subtitle,ass,subrip,mov_text,webvtt
+
+### Prefer certain Sub-Groups
+    subtitle_precedence=title
     subtitle_title_order=mtbb,commie
+
+### Prefer Subtitles with Honorifics
+    subtitle_precedence=title
+    subtitle_title_order=honorific
