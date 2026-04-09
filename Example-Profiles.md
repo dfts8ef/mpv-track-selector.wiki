@@ -14,7 +14,7 @@ The more options included, the more precise the matching
         "description": "Audio Only",
         "audio_lang": ["en"]
     },
-Need at least one `audio_` option and none of `subtitle_` or `secondary_subtitle_` options. Same applies for `Subtitle Only` and `Secondary Subtitle Only`, changing the option respectively
+Need at least one `audio_` option and none of `subtitle_` or `secondary_subtitle_` options. Same applies for `Subtitle Only` and `Secondary Subtitle Only`, changing the option respectively. Video is always selected.
 
 ### Subtitles & Secondary Subtitles
     {
