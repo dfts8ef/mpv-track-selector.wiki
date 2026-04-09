@@ -106,4 +106,4 @@ If your language is not in `track-selector-languages.json`, you can put the code
         "subtitle_lang": ["eng"],
         "subtitle_codec": ["!hdmv_pgs_subtitle", "!dvd_subtitle"]
     },
-This profile will never select PGS or VobSub. If you want to prefer `ASS` or `Text-Based` over other `Image-Based` subtitles, remove `"subtitle_codec": ["!hdmv_pgs_subtitle", "!dvd_subtitle"]` and have `codec` as the first precedence order in `track-selector.conf`: `subtitle_precedence=codec` and `subtitle_codec_order=ass,subrip,mov_text,webvtt,hdmv_pgs_subtitle,dvd_subtitle`. This is the default setting.
+This profile will never select PGS or VobSub. If you want to prefer `ASS` or `Text-Based` over other `Image-Based` subtitles, remove `"subtitle_codec":` option from the profile and see [precedence](https://github.com/dfts8ef/mpv-track-selector/wiki/Precedence#prefer-substation-alpha-assssa-subtitles)
