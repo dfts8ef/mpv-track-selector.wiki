@@ -1,6 +1,6 @@
 Order of profiles matter
 
-The first matching profile is selected but can be changed via the profile menu or switching audio track (assuming there are other matching profiles). If changed the new profile will be maintained on next/previous files for this session. If you want to keep this between sessions toggle the exception with `e` (default keybind - change in track-selector-conf)
+The first matching profile is selected but can be changed via the profile menu or switching audio track (assuming there are other matching profiles). If changed the new profile will be maintained on next/previous files for this session. If you want to keep this between sessions toggle the exception with `e` (default keybind - change in track-selector.conf)
 
 The more options included, the more precise the matching
 
