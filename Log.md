@@ -1,5 +1,7 @@
 An explanation of the additional output from enabling the log option in track-selector.conf.
 
+The output also includes MPV's track-list but was excluded in this explanation.
+
 The profiles used in the example: [here](https://github.com/dfts8ef/mpv-track-selector/blob/main/track-selector-profiles.json)
 
 ### Example File
