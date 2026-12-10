@@ -28,21 +28,17 @@ Need at least one `audio_` option and none of `subtitle_` or `secondary_subtitle
     {
         "description": "Anime Subtitled",
         "audio_lang": ["jpn"],
-        "audio_title": ["!commentary?"],
-        "audio_visual-impaired": "no",
+        "audio_commentary": "no",
         "subtitle_lang": ["eng"],
         "subtitle_title": ["english?", "full?", "dialog?", "!sign?", ""],
         "subtitle_forced": "no",
-        "subtitle_hearing-impaired": "no"
     },
     {
         "description": "Anime Dubbed",
         "audio_lang": ["eng"],
-        "audio_title": ["!commentary?"],
-        "audio_visual-impaired": "no",
+        "audio_commentary": "no",
         "subtitle_lang": ["eng"],
         "subtitle_title": ["sign?", "song?"],
-        "subtitle_hearing-impaired": "no"
     },
 The order of profiles matter. If you prefer sub, have the sub profile above the dub profile.
 
@@ -56,7 +52,7 @@ The order of profiles matter. If you prefer sub, have the sub profile above the 
     {
         "description": "External Subtitle",
         "audio_lang": ["!eng", "!und", "!zxx"],
-        "audio_title": ["!commentary?"],
+        "audio_commentary": "no",
         "audio_visual-impaired": "no",
         "subtitle_lang": ["eng", "und"],
         "subtitle_external": "yes"
@@ -66,7 +62,7 @@ The order of profiles matter. If you prefer sub, have the sub profile above the 
     {
         "description": "Forced Subtitles",
         "audio_lang": ["eng"],
-        "audio_title": ["!commentary?"],
+        "audio_commentary": "no",
         "audio_visual-impaired": "no",
         "subtitle_lang": ["eng"],
         "subtitle_forced": "yes",
@@ -101,7 +97,7 @@ If your language is not in `track-selector-languages.json`, you can put the code
     {
         "description": "Editable Subtitles",
         "audio_lang": ["!eng"],
-        "audio_title": ["!commentary?"],
+        "audio_commentary": "no",
         "audio_visual-impaired": "no",
         "subtitle_lang": ["eng"],
         "subtitle_codec": ["!hdmv_pgs_subtitle", "!dvd_subtitle"]
