@@ -9,7 +9,10 @@ Subtitle precedence is used for secondary subtitles as well.
 | codec | Yes | Yes | Ordered list (earliest preferred) |
 | channels | Yes | No | Ordered list (earliest preferred) |
 | title | Yes | Yes | Ordered list (earliest preferred) |
+| lang | Yes | Yes | Ordered list (earliest preferred) |
 | default | Yes | Yes | Has default flag |
+| original | Yes | Yes | Has original flag |
+| commentary | Yes | Yes | Has commentary flag |
 | bitrate | Yes | Yes | Highest value |
 | id | Yes | Yes | Lowest value |
 
@@ -52,7 +55,7 @@ This filters tracks down to `sid=1`
 
 ### Prefer Original Audio over Dub
     audio_precedence=title
-    audio_title_order=original,dub
+    audio_original_order=yes
 
 ### Prefer Substation Alpha (ASS/SSA) Subtitles
     subtitle_precedence=codec
